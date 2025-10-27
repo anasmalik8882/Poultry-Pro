@@ -92,7 +92,7 @@ Poultry Baba:""";
     try {
       final model = GenerativeModel(
         model: 'gemini-2.5-flash',
-        apiKey: 'AIzaSyDHoVrEn6YKi1AEU_WqhqQ1wT7SyOoYjOQ',
+        apiKey: 'API-KEY',
       );
       final content = [Content.text(fullPrompt)];
       final getResponse = await model.generateContent(content);
